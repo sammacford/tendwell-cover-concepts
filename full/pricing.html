@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pricing — Tendwell</title>
+<meta name="description" content="Tendwell pricing: $49 Starter, $99 Growth, $199 Scale per month. One price per business, not per seat. Annual billing 20% off. Texts $0.025 over allowance.">
+<style>
+:root{--teal:#0f5257;--deep:#0a3a3e;--soft:#e6f2f1;--paper:#fdfaf5;--ink:#17201f;--muted:#5c6b69;--line:#e7e0d4;--coral:#ff6b4a;--green:#1e9e6a;--white:#fff;--r:20px;--sh:0 18px 45px rgba(15,82,87,.16)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer;border:0}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.eyebrow{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--teal);font-weight:800}
+h1{font-size:clamp(34px,8vw,56px);font-weight:800;line-height:1.08;letter-spacing:-.02em}
+h2{font-size:clamp(26px,6vw,38px);font-weight:800;margin:10px 0 12px}
+.sub{font-size:18px;color:var(--muted);max-width:620px}.sub b{color:var(--ink)}
+header{position:sticky;top:0;z-index:20;background:rgba(253,250,245,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;max-width:1080px;margin:0 auto;padding:14px 20px}
+.logo{display:flex;align-items:center;gap:9px;font-weight:900;font-size:21px}.logo-mark{width:32px;height:32px;border-radius:10px;background:var(--teal);color:#fff;display:grid;place-items:center;font-size:18px}
+.nav-links{display:none;gap:24px;font-size:15px;font-weight:600;color:var(--muted)}.nav-links a.on{color:var(--teal)}
+.btn{display:inline-block;background:var(--coral);color:#fff;font-weight:800;padding:14px 22px;border-radius:999px;font-size:16px;box-shadow:0 8px 20px rgba(255,107,74,.35)}
+.btn.small{padding:10px 16px;font-size:14px}.btn.teal{background:var(--teal);box-shadow:0 8px 20px rgba(15,82,87,.3)}.btn.ghost{background:var(--white);color:var(--teal);border:1.5px solid var(--teal);box-shadow:none}
+.hero{padding:56px 0 10px;text-align:center}.hero .sub{margin:16px auto 0}.fine{font-size:13px;color:var(--muted)}.fine b{color:var(--teal)}
+section{padding:48px 0}.center{text-align:center}
+.toggle{display:inline-flex;background:#ece7db;border-radius:999px;padding:4px;margin:22px 0 6px}.toggle button{padding:9px 18px;border-radius:999px;font-weight:800;font-size:14px;color:var(--muted);background:transparent}.toggle button.on{background:var(--teal);color:#fff}
+.save{font-size:13px;font-weight:800;color:var(--green)}
+.plans{display:grid;gap:16px;margin-top:22px}.plan{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px;text-align:left;position:relative}
+.plan.pop{border:2px solid var(--teal);box-shadow:var(--sh)}.plan .flag{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--teal);color:#fff;font-size:12px;font-weight:800;padding:6px 13px;border-radius:999px;white-space:nowrap}
+.plan h3{font-size:20px}.plan .for{color:var(--muted);font-size:14.5px;margin:4px 0 16px}.price{font-size:46px;font-weight:900;letter-spacing:-.03em}.price small{font-size:15px;font-weight:700;color:var(--muted)}.bill-note{font-size:13px;color:var(--muted);min-height:20px}
+.plan ul{list-style:none;margin:18px 0 22px}.plan li{padding:8px 0 8px 28px;position:relative;font-size:15px;border-bottom:1px solid #f2eee4}.plan li:last-child{border-bottom:0}.plan li::before{content:"✓";position:absolute;left:2px;color:var(--teal);font-weight:900}.plan li em{font-style:normal;color:var(--muted);font-size:13.5px}
+.plan .btn{width:100%;text-align:center}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;font-size:14.5px;margin-top:28px}
+th,td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line)}th{background:var(--soft);font-size:13px;text-transform:uppercase;letter-spacing:.05em}td:last-child,th:last-child{text-align:center}
+.note{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px;margin-top:16px;text-align:left}.note h3{margin-bottom:6px}.note p{color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:34px 0 44px;text-align:center;color:var(--muted);font-size:14px}footer b{color:var(--ink)}footer .flinks{margin-top:10px}footer .flinks a{margin:0 10px;font-weight:700;color:var(--teal)}
+@media(min-width:720px){.nav-links{display:flex}.plans{grid-template-columns:repeat(3,1fr)}}
+</style>
+</head>
+<body>
+<header><nav class="nav">
+<a class="logo" href="index.html"><span class="logo-mark">T</span>Tendwell</a>
+<div class="nav-links"><a href="index.html">Home</a><a href="how-it-works.html">How it works</a><a class="on" href="pricing.html">Pricing</a><a href="faq.html">FAQ</a><a href="about.html">About &amp; Contact</a></div>
+<a class="btn small teal" href="signup.html">Start free trial</a>
+</nav></header>
+<main>
+<div class="wrap hero">
+<p class="eyebrow">Pricing</p>
+<h1>One price per business.<br>Every seat included.</h1>
+<p class="sub">Not per seat. Not per user. The whole team uses Tendwell for one flat price — so adding help never adds a bill.</p>
+<div><div class="toggle" role="group" aria-label="Billing period"><button id="btnMonthly" class="on" type="button">Monthly</button><button id="btnAnnual" type="button">Annual — 20% off</button></div>
+<p class="save" id="saveNote">Monthly — $49 / $99 / $199 per month. Switch to annual to save 20%.</p></div>
+<div class="plans" style="text-align:left">
+<div class="plan"><h3>Starter</h3><p class="for">For getting the loop working: every lead answered, every job invoiced.</p>
+<div class="price"><span class="p" data-m="49" data-a="39">$49</span><small>/month</small></div><p class="bill-note" data-m="Billed monthly." data-a="Billed annually.">Billed monthly.</p>
+<ul><li>Pipeline &amp; contacts</li><li>Built-in texting</li><li>Follow-up automation <em>· ready-made templates</em></li><li>Invoicing &amp; pay-by-text</li><li>Scheduling</li><li>Missed-call text-back</li><li>Text allowance included <em>· $0.025 per text over allowance</em></li></ul>
+<a class="btn ghost" href="signup.html">Start 14-day free trial</a></div>
+<div class="plan pop"><span class="flag">Most popular</span><h3>Growth</h3><p class="for">For making it automatic: follow-up, email, reviews — and the creator add-on.</p>
+<div class="price"><span class="p" data-m="99" data-a="79">$99</span><small>/month</small></div><p class="bill-note" data-m="Billed monthly." data-a="Billed annually.">Billed monthly.</p>
+<ul><li>Everything in Starter</li><li>Reviews <em>· requests fire automatically after a job is paid</em></li><li>Email marketing</li><li>More automation &amp; capacity</li><li>UGC / creator module <em>· Growth-tier add-on</em></li><li>Larger text allowance <em>· $0.025 per text over allowance</em></li></ul>
+<a class="btn" href="signup.html">Start 14-day free trial</a></div>
+<div class="plan"><h3>Scale</h3><p class="for">For more than one location or team — more volume, more control.</p>
+<div class="price"><span class="p" data-m="199" data-a="159">$199</span><small>/month</small></div><p class="bill-note" data-m="Billed monthly." data-a="Billed annually.">Billed monthly.</p>
+<ul><li>Everything in Growth</li><li>For busier teams and higher volume</li><li>Multi-location &amp; team controls</li><li>Priority support</li><li>Largest text allowance <em>· $0.025 per text over allowance</em></li></ul>
+<a class="btn ghost" href="signup.html">Start 14-day free trial</a></div>
+</div>
+</div>
+<section style="padding-top:0"><div class="wrap center">
+<h2>Compare, line by line.</h2>
+<table>
+<tr><th>What's included</th><th>Starter $49</th><th>Growth $99</th><th>Scale $199</th></tr>
+<tr><td>Pipeline &amp; contacts</td><td>✓</td><td>✓</td><td>✓</td></tr>
+<tr><td>Built-in texting + missed-call text-back</td><td>✓</td><td>✓</td><td>✓</td></tr>
+<tr><td>Follow-up automation (ready-made templates)</td><td>✓</td><td>✓</td><td>✓</td></tr>
+<tr><td>Invoicing &amp; pay-by-text, payment links, recurring payments</td><td>✓</td><td>✓</td><td>✓</td></tr>
+<tr><td>Scheduling &amp; booking</td><td>✓</td><td>✓</td><td>✓</td></tr>
+<tr><td>Reviews (automatic requests after a job is paid)</td><td>—</td><td>✓</td><td>✓</td></tr>
+<tr><td>Email marketing</td><td>—</td><td>✓</td><td>✓</td></tr>
+<tr><td>UGC / creator module</td><td>—</td><td>Add-on</td><td>Add-on</td></tr>
+<tr><td>Multi-location &amp; team controls</td><td>—</td><td>—</td><td>✓</td></tr>
+<tr><td>Priority support</td><td>—</td><td>—</td><td>✓</td></tr>
+</table>
+<p class="fine" style="margin-top:14px">Prices shown are monthly rates. Annual billing is 20% off — <b>$39 / $79 / $159 per month, billed annually.</b></p>
+<div class="note"><h3>Texts: $0.025 each over your plan allowance.</h3><p>Every plan includes a text allowance, shown on your plan before you start. Texts over that allowance are $0.025 each — that is the only usage charge. There is no per-seat charge, ever: add your whole team for the same one price per business.</p></div>
+<div class="note"><h3>How to choose.</h3><p><b>Starter</b> if you just need the loop — every lead answered, every job invoiced and paid by text. <b>Growth</b> if you want it automatic — follow-up, email, reviews, and the creator add-on. <b>Scale</b> if you run more than one location or team. Every plan starts with the same 14-day free trial, no credit card required.</p></div>
+<div style="margin-top:28px"><a class="btn" href="signup.html">Start 14-day free trial</a><p class="fine" style="margin-top:12px">Free for 14 days. <b>No credit card required.</b> Cancel anytime — monthly, no contract.</p></div>
+</div></section>
+</main>
+<footer><div class="wrap">
+<p><b>Tendwell</b> — the CRM for small businesses. Pipeline · Contacts · Built-in texting · Follow-up automation · Invoicing &amp; pay-by-text · Reviews · Scheduling.</p>
+<p style="margin-top:8px">One price per business, not per seat. Texts $0.025 over allowance. Annual 20% off.</p>
+<p class="flinks"><a href="index.html">Home</a><a href="how-it-works.html">How it works</a><a href="pricing.html">Pricing</a><a href="faq.html">FAQ</a><a href="signup.html">Start trial</a><a href="about.html">About &amp; Contact</a></p>
+</div></footer>
+<script>
+(function(){var mBtn=document.getElementById('btnMonthly'),aBtn=document.getElementById('btnAnnual'),save=document.getElementById('saveNote');
+function setBilling(annual){mBtn.classList.toggle('on',!annual);aBtn.classList.toggle('on',annual);
+document.querySelectorAll('.price .p').forEach(function(el){el.textContent='$'+(annual?el.getAttribute('data-a'):el.getAttribute('data-m'))});
+document.querySelectorAll('.bill-note').forEach(function(el){el.textContent=annual?el.getAttribute('data-a'):el.getAttribute('data-m')});
+save.textContent=annual?'Annual saves 20% — $39 / $79 / $159 per month, billed annually.':'Monthly — $49 / $99 / $199 per month. Switch to annual to save 20%.'}
+mBtn.addEventListener('click',function(){setBilling(false)});aBtn.addEventListener('click',function(){setBilling(true)});})();
+</script>
+</body>
+</html>
