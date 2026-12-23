@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tendwell — Every lead answered in minutes. Every job paid by text.</title>
+<meta name="description" content="Tendwell is the CRM for small businesses: pipeline, contacts, built-in texting, follow-up automation, invoicing and pay-by-text, reviews, and scheduling. One price per business. 14-day free trial, no card required.">
+<style>
+  :root{
+    --accent:#0b7a5f; --accent-dark:#095c48; --accent-soft:#e6f4ef;
+    --ink:#14201c; --muted:#5b6b65; --line:#e3e8e5; --bg:#ffffff; --soft:#f6f8f7;
+    --radius:20px; --max:680px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    font-size:18px;line-height:1.55;-webkit-font-smoothing:antialiased}
+  a{color:var(--accent-dark)}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+  header{position:sticky;top:0;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);z-index:20}
+  .bar{display:flex;align-items:center;justify-content:space-between;max-width:var(--max);
+    margin:0 auto;padding:14px 20px}
+  .logo{font-size:24px;font-weight:800;letter-spacing:-.04em;text-decoration:none;color:var(--ink)}
+  .logo span{color:var(--accent)}
+  .bar a.trial{font-size:15px;font-weight:700;color:#fff;background:var(--accent);
+    padding:10px 16px;border-radius:999px;text-decoration:none;white-space:nowrap}
+  .hero{padding:56px 0 8px;text-align:center}
+  .eyebrow{display:inline-block;font-size:13px;font-weight:800;letter-spacing:.12em;
+    text-transform:uppercase;color:var(--accent-dark);background:var(--accent-soft);
+    padding:8px 14px;border-radius:999px}
+  h1{font-size:clamp(38px,10.5vw,56px);line-height:1.05;letter-spacing:-.045em;
+    margin:22px 0 16px;font-weight:800}
+  h1 em{font-style:normal;color:var(--accent)}
+  .lede{font-size:20px;line-height:1.5;color:var(--muted);margin:0 auto 26px;max-width:34ch}
+  .lede strong{color:var(--ink)}
+  .cta-row{display:flex;flex-direction:column;gap:12px;align-items:stretch}
+  .btn{display:block;text-align:center;text-decoration:none;font-weight:800;font-size:18px;
+    padding:16px 22px;border-radius:16px}
+  .btn-primary{background:var(--accent);color:#fff}
+  .btn-primary:active{background:var(--accent-dark)}
+  .btn-ghost{border:1.5px solid var(--line);color:var(--ink);background:#fff}
+  .proof{font-size:15px;color:var(--muted);margin:16px 0 0}
+  .proof strong{color:var(--ink)}
+  .demo{padding:36px 0 8px}
+  .phone{max-width:420px;margin:0 auto;background:#10201b;border-radius:36px;
+    padding:12px;box-shadow:0 24px 60px rgba(16,32,27,.22)}
+  .screen{background:#fff;border-radius:28px;overflow:hidden}
+  .screen-head{padding:16px 18px 12px;border-bottom:1px solid var(--line);
+    display:flex;justify-content:space-between;align-items:center}
+  .screen-head b{font-size:16px;letter-spacing:-.02em}
+  .live{font-size:12px;font-weight:800;color:var(--accent-dark);background:var(--accent-soft);
+    padding:5px 9px;border-radius:999px}
+  .chat{padding:18px 16px 8px;display:flex;flex-direction:column;gap:10px;min-height:300px}
+  .msg{max-width:82%;padding:12px 14px;border-radius:18px;font-size:16px;line-height:1.45;
+    opacity:0;transform:translateY(8px);transition:opacity .45s ease,transform .45s ease}
+  .msg.show{opacity:1;transform:none}
+  .msg.in{background:#f1f4f2;border-bottom-left-radius:6px;align-self:flex-start}
+  .msg.out{background:var(--accent);color:#fff;border-bottom-right-radius:6px;align-self:flex-end}
+  .msg small{display:block;font-size:12px;opacity:.75;margin-top:6px}
+  .paid{margin:6px 16px 18px;background:var(--accent-soft);border-radius:16px;
+    padding:16px;display:flex;justify-content:space-between;align-items:center;
+    opacity:0;transform:translateY(8px);transition:opacity .45s ease,transform .45s ease}
+  .paid.show{opacity:1;transform:none}
+  .paid b{font-size:16px}
+  .paid span{display:block;font-size:13px;color:var(--muted)}
+  .paid strong{font-size:24px;letter-spacing:-.03em;color:var(--accent-dark)}
+  .demo-cap{text-align:center;font-size:14px;color:var(--muted);margin:14px 0 0}
+  .steps{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:28px 0 0}
+  .step{background:var(--soft);border:1px solid var(--line);border-radius:16px;padding:16px}
+  .step b{display:block;font-size:26px;color:var(--accent);letter-spacing:-.03em}
+  .step p{margin:6px 0 0;font-size:15px;line-height:1.45}
+  .step p strong{color:var(--ink)}
+  section{padding:56px 0 8px}
+  h2{font-size:32px;line-height:1.12;letter-spacing:-.035em;margin:0 0 12px;text-align:center}
+  .sub{text-align:center;color:var(--muted);margin:0 auto 28px;max-width:42ch}
+  .feat{border-top:1px solid var(--line);padding:20px 2px}
+  .feat h3{margin:0 0 6px;font-size:20px;letter-spacing:-.02em}
+  .feat h3::before{content:"— ";color:var(--accent)}
+  .feat p{margin:0;color:var(--muted)}
+  .toggle{display:flex;justify-content:center;gap:8px;margin:0 0 20px}
+  .toggle button{font:inherit;font-size:15px;font-weight:700;padding:10px 16px;border-radius:999px;
+    border:1.5px solid var(--line);background:#fff;cursor:pointer}
+  .toggle button[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .toggle small{font-weight:600;color:var(--accent-dark)}
+  .plan{border:1.5px solid var(--line);border-radius:var(--radius);padding:24px;margin-bottom:16px}
+  .plan.hot{border-color:var(--accent);box-shadow:0 12px 32px rgba(11,122,95,.12)}
+  .plan h3{margin:0;font-size:22px;letter-spacing:-.02em}
+  .plan .tag{font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;
+    color:var(--accent-dark)}
+  .price{font-size:52px;font-weight:800;letter-spacing:-.05em;margin:12px 0 2px}
+  .price span{font-size:18px;font-weight:600;color:var(--muted);letter-spacing:0}
+  .per{font-size:15px;color:var(--muted);margin:0 0 16px}
+  .per strong{color:var(--ink)}
+  .plan ul{margin:0 0 20px;padding:0;list-style:none}
+  .plan li{padding:8px 0 8px 28px;position:relative;border-top:1px solid var(--line)}
+  .plan li::before{content:"✓";position:absolute;left:4px;color:var(--accent);font-weight:800}
+  .plan li small{color:var(--muted)}
+  .note{font-size:14px;color:var(--muted);text-align:center;margin:4px 0 0}
+  .trial-box{background:var(--ink);color:#fff;border-radius:24px;padding:32px 24px;text-align:center}
+  .trial-box h2{color:#fff}
+  .trial-box p{color:#c8d2cd;margin:0 auto 22px;max-width:38ch}
+  .trial-box .btn-primary{width:100%}
+  .trial-box small{display:block;margin-top:14px;color:#9fb0a8;font-size:14px}
+  footer{padding:40px 0 56px;text-align:center;color:var(--muted);font-size:14px}
+  footer b{color:var(--ink)}
+  @media(min-width:640px){
+    .cta-row{flex-direction:row;justify-content:center}
+    .btn{padding:16px 28px}
+    .steps{grid-template-columns:repeat(4,1fr)}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <a class="logo" href="#top">Tend<span>well</span></a>
+    <a class="trial" href="#pricing">Start free trial</a>
+  </div>
+</header>
+
+<main id="top" class="wrap">
+  <div class="hero">
+    <span class="eyebrow">CRM for small businesses</span>
+    <h1>Every lead answered in <em>minutes.</em><br>Every job paid by <em>text.</em></h1>
+    <p class="lede">Tendwell is your pipeline, contacts, texting, follow-ups, invoicing and scheduling — in one place. <strong>No lead left waiting. No invoice left chasing.</strong></p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="#demo">See it work — live demo ↓</a>
+      <a class="btn btn-ghost" href="#pricing">See pricing</a>
+    </div>
+    <p class="proof"><strong>14-day free trial. No card required.</strong><br>One price per business — not per seat.</p>
+  </div>
+
+  <div class="demo" id="demo">
+    <div class="phone" role="img" aria-label="Demo of Tendwell: a lead texts, Tendwell replies in seconds, a booking confirms, and a payment lands by text.">
+      <div class="screen">
+        <div class="screen-head"><b>New lead · Sarah</b><span class="live">● LIVE DEMO</span></div>
+        <div class="chat" id="chat">
+          <div class="msg in" data-step="0">Hi! Do you have anything open this Thursday? My sink is leaking. <small>Sarah · 9:41 AM · text</small></div>
+          <div class="msg out" data-step="1">Hi Sarah — yes, Thursday at 10:30 works. Want me to hold it for you? <small>Tendwell · replied in seconds · 9:41 AM</small></div>
+          <div class="msg in" data-step="2">Yes please! <small>Sarah · 9:42 AM</small></div>
+          <div class="msg out" data-step="3">Booked — Thursday 10:30. I’ll text you a reminder the day before. <small>Tendwell · booking confirmed</small></div>
+        </div>
+        <div class="paid" id="paid">
+          <div><b>Paid by text</b><span>Invoice #1042 · Example job</span></div>
+          <strong>$180</strong>
+        </div>
+      </div>
+    </div>
+    <p class="demo-cap">This is the product, not a stock photo. Press play to watch one lead become a booked, paid job.</p>
+    <div style="text-align:center;margin-top:14px">
+      <button class="btn btn-primary" id="replay" type="button" style="border:0;cursor:pointer">▶ Replay the demo</button>
+    </div>
+    <div class="steps">
+      <div class="step"><b>1 · Text</b><p><strong>A lead texts.</strong> It lands in your pipeline, with their contact, automatically.</p></div>
+      <div class="step"><b>2 · Reply</b><p><strong>Tendwell replies in seconds</strong> — and follows up if they go quiet.</p></div>
+      <div class="step"><b>3 · Book</b><p><strong>A booking confirms</strong> on your schedule, with reminders built in.</p></div>
+      <div class="step"><b>4 · Paid</b><p><strong>The invoice is paid by text.</strong> No chasing, no phone tag.</p></div>
+    </div>
+  </div>
+
+  <section>
+    <h2>Everything a small business needs. Nothing it has to stitch together.</h2>
+    <p class="sub">One login. One price per business. The work — and the money — in the same place.</p>
+    <div class="feat"><h3>Pipeline</h3><p>See every lead, every job, and what happens next — at a glance, on your phone.</p></div>
+    <div class="feat"><h3>Contacts</h3><p>Every customer, every conversation, in one record. No more searching through texts and inboxes.</p></div>
+    <div class="feat"><h3>Built-in texting</h3><p>Tendwell’s own texting product — reply, follow up and confirm from inside the CRM.</p></div>
+    <div class="feat"><h3>Follow-up automation</h3><p>Missed calls and quiet leads get a fast, polite follow-up — automatically, in minutes.</p></div>
+    <div class="feat"><h3>Invoicing &amp; pay-by-text</h3><p>Send the invoice by text. Get paid by text. The money plumbing is built in, not bolted on.</p></div>
+    <div class="feat"><h3>Reviews</h3><p>Ask happy customers for a review at the right moment — right after the job is done and paid.</p></div>
+    <div class="feat"><h3>Scheduling</h3><p>Book jobs, confirm by text, and remind customers automatically. Fewer no-shows, fuller days.</p></div>
+  </section>
+
+  <section id="pricing">
+    <h2>One price per business. Not per seat.</h2>
+    <p class="sub">Add your whole team. The price doesn’t change.</p>
+    <div class="toggle" role="group" aria-label="Billing period">
+      <button type="button" id="btnMonthly" aria-pressed="true">Monthly</button>
+      <button type="button" id="btnAnnual" aria-pressed="false">Annual <small>— 20% off</small></button>
+    </div>
+
+    <div class="plan">
+      <h3>Starter</h3>
+      <p class="price" data-monthly="$49" data-annual="$39">$49<span>/mo</span></p>
+      <p class="per"><strong>One price per business.</strong> <span class="bill-note">Billed monthly.</span></p>
+      <ul>
+        <li>Pipeline &amp; contacts</li>
+        <li>Built-in texting</li>
+        <li>Follow-up automation</li>
+        <li>Invoicing &amp; pay-by-text</li>
+        <li>Scheduling</li>
+      </ul>
+      <a class="btn btn-ghost" href="#trial">Start free trial</a>
+    </div>
+
+    <div class="plan hot">
+      <span class="tag">Most popular</span>
+      <h3>Growth</h3>
+      <p class="price" data-monthly="$99" data-annual="$79">$99<span>/mo</span></p>
+      <p class="per"><strong>One price per business.</strong> <span class="bill-note">Billed monthly.</span></p>
+      <ul>
+        <li>Everything in Starter</li>
+        <li>Reviews</li>
+        <li>More automation &amp; capacity</li>
+        <li>UGC / creator module available as a Growth-tier add-on</li>
+      </ul>
+      <a class="btn btn-primary" href="#trial">Start free trial</a>
+    </div>
+
+    <div class="plan">
+      <h3>Scale</h3>
+      <p class="price" data-monthly="$199" data-annual="$159">$199<span>/mo</span></p>
+      <p class="per"><strong>One price per business.</strong> <span class="bill-note">Billed monthly.</span></p>
+      <ul>
+        <li>Everything in Growth</li>
+        <li>For busier teams and higher volume</li>
+        <li>Priority support</li>
+      </ul>
+      <a class="btn btn-ghost" href="#trial">Start free trial</a>
+    </div>
+    <p class="note">Annual billing: 20% off — $39 / $79 / $159 per month, billed annually.<br>Texts are $0.025 each over your plan allowance.</p>
+  </section>
+
+  <section id="trial">
+    <div class="trial-box">
+      <h2>Don’t take our word for it. Try the product.</h2>
+      <p>The demo above is the proof — and so is your first 14 days. No card required, no sales call to start.</p>
+      <a class="btn btn-primary" href="#demo">Start your 14-day free trial</a>
+      <small>14-day free trial · No card required · One price per business</small>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><b>Tendwell</b> — CRM for small businesses.<br>Pipeline · Contacts · Texting · Follow-ups · Invoicing &amp; pay-by-text · Reviews · Scheduling</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var monthlyBtn=document.getElementById('btnMonthly'),
+      annualBtn=document.getElementById('btnAnnual');
+  function setBilling(annual){
+    monthlyBtn.setAttribute('aria-pressed', String(!annual));
+    annualBtn.setAttribute('aria-pressed', String(annual));
+    document.querySelectorAll('.price').forEach(function(el){
+      var v=annual?el.getAttribute('data-annual'):el.getAttribute('data-monthly');
+      el.childNodes[0].textContent=v;
+    });
+    document.querySelectorAll('.bill-note').forEach(function(el){
+      el.textContent=annual?'Billed annually (20% off).':'Billed monthly.';
+    });
+  }
+  monthlyBtn.addEventListener('click',function(){setBilling(false)});
+  annualBtn.addEventListener('click',function(){setBilling(true)});
+  var msgs=document.querySelectorAll('.msg'), paid=document.getElementById('paid'),
+      replay=document.getElementById('replay'), timer=null;
+  function play(){
+    msgs.forEach(function(m){m.classList.remove('show')});
+    paid.classList.remove('show');
+    var i=0;
+    clearInterval(timer);
+    timer=setInterval(function(){
+      if(i<msgs.length){msgs[i].classList.add('show');i++;}
+      else{paid.classList.add('show');clearInterval(timer);}
+    },900);
+  }
+  replay.addEventListener('click',play);
+  var played=false, demo=document.getElementById('demo');
+  function onScroll(){
+    if(played) return;
+    var r=demo.getBoundingClientRect();
+    if(r.top<window.innerHeight*0.85){played=true;play();window.removeEventListener('scroll',onScroll);}
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  onScroll();
+})();
+</script>
+</body>
+</html>
